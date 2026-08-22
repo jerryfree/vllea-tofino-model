@@ -1,0 +1,81 @@
+{
+  "build_date": "Thu Aug 13 11:58:29 2026",
+  "compiler_version": "9.13.4",
+  "mau_stages_used": 11,
+  "program_name": "vllea_v1_reference.p4",
+  "resources": {
+    "action_bus_bytes": {
+      "percent": 11.9141,
+      "total": 1536,
+      "used": 183
+    },
+    "action_slots": {
+      "percent": 0.0,
+      "total": 1152,
+      "used": 0
+    },
+    "exact_result_buses": {
+      "percent": 9.375,
+      "total": 192,
+      "used": 18
+    },
+    "exact_search_buses": {
+      "percent": 16.1458,
+      "total": 192,
+      "used": 31
+    },
+    "hash_bits": {
+      "percent": 9.0144,
+      "total": 4992,
+      "used": 450
+    },
+    "input_xbar_bytes": {
+      "percent": 3.0498,
+      "total": 2328,
+      "used": 71
+    },
+    "logical_tables": {
+      "percent": 31.7708,
+      "total": 192,
+      "used": 61
+    },
+    "map_ram": {
+      "percent": 4.8611,
+      "total": 576,
+      "used": 28
+    },
+    "meter_alu": {
+      "percent": 18.75,
+      "total": 48,
+      "used": 9
+    },
+    "phv_containers": {
+      "percent": 29.9107,
+      "total": 224,
+      "used": 67
+    },
+    "sram": {
+      "percent": 9.5833,
+      "total": 960,
+      "used": 92
+    },
+    "statistic_alu": {
+      "percent": 0.0,
+      "total": 48,
+      "used": 0
+    },
+    "tcam": {
+      "percent": 0.0,
+      "total": 288,
+      "used": 0
+    },
+    "vliw_instructions": {
+      "percent": 10.6771,
+      "total": 384,
+      "used": 41
+    }
+  },
+  "run_id": "353c4ec222bb4eff",
+  "source": "results/run-20260813T115813Z/capacity-1000/tofino/pipe/logs/resources.json",
+  "target_mau_stages": 12
+}

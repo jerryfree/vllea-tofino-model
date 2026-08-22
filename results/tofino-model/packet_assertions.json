@@ -1,0 +1,316 @@
+{
+  "cases": {
+    "drop_after_read": {
+      "read": {
+        "address": 4295098368,
+        "psn": 3,
+        "record_index": 0,
+        "release_slot": 2
+      },
+      "response": {
+        "drop_flag": 1,
+        "packet_length": 128,
+        "record_index": 0,
+        "release_slot": 2
+      },
+      "write": {
+        "address": 4295098368,
+        "dma_length": 160,
+        "drop_flag": 1,
+        "link_id": 2,
+        "psn": 2,
+        "qpn": 66051,
+        "record_index": 0,
+        "release_slot": 2,
+        "rkey": 2712847316
+      }
+    },
+    "flow_to_link": {
+      "read": {
+        "address": 4295229440,
+        "psn": 9,
+        "record_index": 0,
+        "release_slot": 4
+      },
+      "released_original": true,
+      "write": {
+        "address": 4295229440,
+        "dma_length": 160,
+        "drop_flag": 0,
+        "link_id": 1,
+        "psn": 8,
+        "qpn": 66051,
+        "record_index": 0,
+        "release_slot": 4,
+        "rkey": 2712847316
+      }
+    },
+    "forward_after_read": {
+      "read": {
+        "address": 4295032832,
+        "psn": 1,
+        "record_index": 0,
+        "release_slot": 1
+      },
+      "response": {
+        "drop_flag": 0,
+        "packet_length": 128,
+        "record_index": 0,
+        "release_slot": 1
+      },
+      "write": {
+        "address": 4295032832,
+        "dma_length": 160,
+        "drop_flag": 0,
+        "link_id": 1,
+        "psn": 0,
+        "qpn": 66051,
+        "record_index": 0,
+        "release_slot": 1,
+        "rkey": 2712847316
+      }
+    },
+    "inactive_link": {
+      "dropped_before_offload": true
+    },
+    "maximum_untagged_frame": {
+      "read": {
+        "address": 4295360512,
+        "psn": 13,
+        "record_index": 0,
+        "release_slot": 6
+      },
+      "response": {
+        "drop_flag": 0,
+        "packet_length": 1500,
+        "record_index": 0,
+        "release_slot": 6
+      },
+      "write": {
+        "address": 4295360512,
+        "dma_length": 1532,
+        "drop_flag": 0,
+        "link_id": 1,
+        "psn": 12,
+        "qpn": 66051,
+        "record_index": 0,
+        "release_slot": 6,
+        "rkey": 2712847316
+      }
+    },
+    "minimum_frame": {
+      "read": {
+        "address": 4295294976,
+        "psn": 11,
+        "record_index": 0,
+        "release_slot": 5
+      },
+      "response": {
+        "drop_flag": 0,
+        "packet_length": 64,
+        "record_index": 0,
+        "release_slot": 5
+      },
+      "write": {
+        "address": 4295294976,
+        "dma_length": 96,
+        "drop_flag": 0,
+        "link_id": 1,
+        "psn": 10,
+        "qpn": 66051,
+        "record_index": 0,
+        "release_slot": 5,
+        "rkey": 2712847316
+      }
+    },
+    "same_slot_fifo": {
+      "reads": [
+        {
+          "address": 4295163904,
+          "psn": 6,
+          "record_index": 0,
+          "release_slot": 3
+        },
+        {
+          "address": 4295165952,
+          "psn": 7,
+          "record_index": 1,
+          "release_slot": 3
+        }
+      ],
+      "released_in_order": true,
+      "writes": [
+        {
+          "address": 4295163904,
+          "dma_length": 160,
+          "drop_flag": 0,
+          "link_id": 1,
+          "psn": 4,
+          "qpn": 66051,
+          "record_index": 0,
+          "release_slot": 3,
+          "rkey": 2712847316
+        },
+        {
+          "address": 4295165952,
+          "dma_length": 160,
+          "drop_flag": 0,
+          "link_id": 1,
+          "psn": 5,
+          "qpn": 66051,
+          "record_index": 1,
+          "release_slot": 3,
+          "rkey": 2712847316
+        }
+      ]
+    },
+    "wrong_rdma_ingress": {
+      "forged_response_dropped": true
+    }
+  },
+  "elapsed_seconds": 3.451772,
+  "frames": [
+    {
+      "label": "rdma_write",
+      "length": 242,
+      "sha256": "29686047b3164890b9aeb45e796bf3ee787b5ac14c87d6e4ed047e1702ffb88a"
+    },
+    {
+      "label": "rdma_read_request",
+      "length": 82,
+      "sha256": "f6ceaab652a80e96d350ec54a61a1817521cf86fb5121caa5491743788d86ff8"
+    },
+    {
+      "label": "rdma_read_response",
+      "length": 230,
+      "sha256": "e051bacb98230521e58cdf653ae72c4d9d79aa0b15d81a9382b060ffa754fa40"
+    },
+    {
+      "label": "released_original",
+      "length": 128,
+      "sha256": "ef0f65c8bc52fde446b126e463b1865f43d2e0ec75c1eddb1e788b10326e64f7"
+    },
+    {
+      "label": "rdma_write",
+      "length": 242,
+      "sha256": "348d8ace29bbca5bd3a875f5874a2f67774c8e00242466352af5fd150ed427f0"
+    },
+    {
+      "label": "rdma_read_request",
+      "length": 82,
+      "sha256": "42c3cf5d3b5fca26bf66eaca42a2e4c65ca8f59936bbc425dc49ddbb0fc849fc"
+    },
+    {
+      "label": "rdma_read_response",
+      "length": 230,
+      "sha256": "eb210757ed6eaa1cc3553b7e583cbc5fd1b395349bdf56af6114b186a97de452"
+    },
+    {
+      "label": "rdma_write",
+      "length": 242,
+      "sha256": "7124ba0e16a3de9cf374f69f1c48a38e1b1393a50f09a6cab25d203be0a9d1b8"
+    },
+    {
+      "label": "rdma_write",
+      "length": 242,
+      "sha256": "1d4de3cf186fdeccd005327ac8b10f9d9b06b201bf60a6782958bfe781c09694"
+    },
+    {
+      "label": "rdma_read_request",
+      "length": 82,
+      "sha256": "e3f029ebc8d044ea54035ff0be2c72a9242404d237bedabc76be3911762bc6fd"
+    },
+    {
+      "label": "rdma_read_response",
+      "length": 230,
+      "sha256": "f3c31bc310c53aba76c8ef63700972b1e48cff75977923ca8a1a7a00687b5d78"
+    },
+    {
+      "label": "released_fifo_original",
+      "length": 128,
+      "sha256": "954f8796ed283b3d6fc2c79a64a565b422e82e12a2b9ba457118173a701eab3e"
+    },
+    {
+      "label": "rdma_read_request",
+      "length": 82,
+      "sha256": "9bc42f07f9ff7c18d9677521da0eb8a5fc7d929035444e257b59d8182ae437c0"
+    },
+    {
+      "label": "rdma_read_response",
+      "length": 230,
+      "sha256": "6931435b1aebeef12b2f67bf67c74786ca4ed5fac5f03e637afd33689f52a437"
+    },
+    {
+      "label": "released_fifo_original",
+      "length": 128,
+      "sha256": "84c2bb3e4c3cbe511d7d42f5e6ad329286216308fc60ee2bceb76fd8eb127352"
+    },
+    {
+      "label": "rdma_write",
+      "length": 242,
+      "sha256": "ecd171935d57cc349ddd60efc0ecb12f83afe9f9347406f1daec322111dc6f7a"
+    },
+    {
+      "label": "rdma_read_request",
+      "length": 82,
+      "sha256": "9fc7f65fc483c01faa866b4d5ab45bb7bc8ffdcf34c41928c79ecd29e1b48fe6"
+    },
+    {
+      "label": "rdma_read_response",
+      "length": 230,
+      "sha256": "6a566d0ab69d52c685b6d913e7f3554705c364f68558e8c01db1fd05bd02344c"
+    },
+    {
+      "label": "released_classified_original",
+      "length": 128,
+      "sha256": "aa3b3cf3665a17ea01103b42352aed7a8f393a56b77dcb611458357d02644ce4"
+    },
+    {
+      "label": "rdma_write",
+      "length": 178,
+      "sha256": "b49e8a11db276c4a0e595d6ecb308f36334fe96efcad3a6cc05b062664026f60"
+    },
+    {
+      "label": "rdma_read_request",
+      "length": 82,
+      "sha256": "52028a9115177e272daffd836643b5e2ce2bd364acedec997aaae86bb9026608"
+    },
+    {
+      "label": "rdma_read_response",
+      "length": 166,
+      "sha256": "cc9fc43e2ef584cec172b2d97ab189eb9a7aa8d40482429cc1184ce00b7c381e"
+    },
+    {
+      "label": "released_original",
+      "length": 64,
+      "sha256": "ecf34c600b575b9f03d89eeb4322120f8186b29c1e2109de31cd37dc935eebef"
+    },
+    {
+      "label": "rdma_write",
+      "length": 1614,
+      "sha256": "03bd0b325cc8311078cad9879d4e42059de50850306966b52eaf460644dc0abc"
+    },
+    {
+      "label": "rdma_read_request",
+      "length": 82,
+      "sha256": "958523a9ec397a50ccd328a5624bcfed5d0c5a2a3628e1eeaebdc1dfb78eb779"
+    },
+    {
+      "label": "rdma_read_response",
+      "length": 1602,
+      "sha256": "407452aaad091154f8094b6b2689f87f4383b3ec1eeab445b2252bdc67ce743b"
+    },
+    {
+      "label": "released_original",
+      "length": 1500,
+      "sha256": "b1864418aa840468040710c6ae7e4f3ff91a6890e52d7dbc7a98558ad5fbfecc"
+    }
+  ],
+  "program": "vllea_v1_reference",
+  "status": "success",
+  "topology": {
+    "destination_port": 1,
+    "fake_rdma_port": 2,
+    "source_port": 0
+  }
+}

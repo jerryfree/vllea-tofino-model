@@ -1,0 +1,60 @@
+{
+  "capacity": 1000,
+  "errors": [],
+  "lut_entries": 4096,
+  "status": "success",
+  "verified": {
+    "exp_lut": {
+      "size": 4096,
+      "table_type": "MatchAction_Direct"
+    },
+    "flow_to_link": {
+      "size": 1000,
+      "table_type": "MatchAction_Direct"
+    },
+    "front_slot_register": {
+      "size": 1,
+      "table_type": "Register"
+    },
+    "last_seen_register": {
+      "size": 1000,
+      "table_type": "Register"
+    },
+    "link_profile": {
+      "size": 1000,
+      "table_type": "MatchAction_Direct"
+    },
+    "log_elapsed_lut": {
+      "size": 4096,
+      "table_type": "MatchAction_Direct"
+    },
+    "log_rate_lut": {
+      "size": 4096,
+      "table_type": "MatchAction_Direct"
+    },
+    "loss_compare_lut": {
+      "size": 65536,
+      "table_type": "MatchAction_Direct"
+    },
+    "psn_register": {
+      "size": 1000,
+      "table_type": "Register"
+    },
+    "rate_meter": {
+      "size": 1000,
+      "table_type": "Meter"
+    },
+    "rdma_write_profile": {
+      "size": 1000,
+      "table_type": "MatchAction_Direct"
+    },
+    "slot_boundary_register": {
+      "size": 1,
+      "table_type": "Register"
+    },
+    "token_register": {
+      "size": 1000,
+      "table_type": "Register"
+    }
+  }
+}

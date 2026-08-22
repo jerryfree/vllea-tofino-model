@@ -1,0 +1,36 @@
+Using SDE /virtsat-code/upstream/open-p4studio
+Using SDE_INSTALL /virtsat-code/upstream/open-p4studio/install
+Using TEST_DIR /virtsat-code/upstream/open-p4studio/pkgsrc/p4-examples/p4_16_programs/vllea_v1_reference
+Using Port Info File /virtsat-code/upstream/open-p4studio/pkgsrc/p4-examples/p4_16_programs/vllea_v1_reference/ports.json
+Using PATH /virtsat-code/upstream/open-p4studio/install/bin:/virtsat-code/upstream/open-p4studio/install/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+Arch is tofino
+Target is asic-model
+<string>:1: DeprecationWarning: The distutils package is deprecated and slated for removal in Python 3.12. Use setuptools or check PEP 632 for potential alternatives
+<string>:1: DeprecationWarning: The distutils.sysconfig module is deprecated, use sysconfig instead
+/virtsat-code/upstream/open-p4studio/install/bin/sdepythonpath.py:20: DeprecationWarning: The distutils package is deprecated and slated for removal in Python 3.12. Use setuptools or check PEP 632 for potential alternatives
+  from distutils.sysconfig import get_python_lib
+/virtsat-code/upstream/open-p4studio/install/bin/sdepythonpath.py:20: DeprecationWarning: The distutils.sysconfig module is deprecated, use sysconfig instead
+  from distutils.sysconfig import get_python_lib
+Using bf_pktpy.
+Connecting to localhost port 7777 to check status on these devices: [0]
+Waiting for device 0 to be ready
+sudo: unable to resolve host c6a69a6820c3: Temporary failure in name resolution
+/virtsat-code/upstream/open-p4studio/install/lib/python3.10/site-packages/p4testutils/run_ptf_tests.py:8: DeprecationWarning: The distutils package is deprecated and slated for removal in Python 3.12. Use setuptools or check PEP 632 for potential alternatives
+  from distutils.spawn import find_executable
+Started port clean script
+test.VlleaV1RdmaRoundTripTest ... Subscribe attempt #1
+Subscribe response received 0
+Received vllea_v1_reference on GetForwarding on client 0, device 0
+Binding with p4_name vllea_v1_reference
+Binding with p4_name vllea_v1_reference successful!!
+Received vllea_v1_reference on GetForwarding on client 0, device 0
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 4.788s
+
+OK
+Using packet manipulation module: bf_pktpy.ptf.packet_pktpy
+veth1
+veth3
+veth5

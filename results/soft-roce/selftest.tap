@@ -1,0 +1,12 @@
+TAP version 13
+1..4
+# INFO client dev=rxe_vllea_c port=1 gid_index=1 gid=::ffff:192.0.2.1 pd=0x5b3c66eeae80 cq=pending mr=0x5b3c66ef0610 addr=0x5b3c66ef1000 length=4096 lkey=0x00000222 rkey=0x00000222
+# INFO server dev=rxe_vllea_c port=1 gid_index=1 gid=::ffff:192.0.2.1 pd=0x5b3c66ee7cd0 cq=pending mr=0x5b3c66ef0740 addr=0x5b3c66ef3000 length=4096 lkey=0x000003ac rkey=0x000003ac
+# INFO qp_pair=1 client_qpn=0x000011 server_qpn=0x000012 client_cq=0x5b3c66ef0de0 server_cq=0x5b3c66ef2530 state=RTS
+ok 1 - RDMA WRITE changed the registered remote MR
+ok 2 - RDMA READ copied the registered remote MR locally
+# INFO qp_pair=2 client_qpn=0x000013 server_qpn=0x000014 client_cq=0x5b3c66ef2a50 server_cq=0x5b3c66ef2bb0 state=RTS
+ok 3 - bad RKey RDMA WRITE rejected: completion=remote access error (10) vendor_err=0x0
+# INFO qp_pair=3 client_qpn=0x000015 server_qpn=0x000016 client_cq=0x5b3c66ef41f0 server_cq=0x5b3c66ef4350 state=RTS
+ok 4 - out-of-bounds RDMA WRITE rejected: completion=remote access error (10) vendor_err=0x0
+PASS: PD/CQ/RC-QP/MR, WRITE, READ, bad-RKey, and bounds checks

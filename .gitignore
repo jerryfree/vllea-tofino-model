@@ -1,0 +1,12 @@
+.DS_Store
+.cache/
+__pycache__/
+*.py[cod]
+
+# Generated compiler and runtime artifacts. Curated evidence under results/ is tracked.
+build/
+runtime/results/
+results/run-*/
+results/latest
+rdma_verbs/rdma_verbs_selftest
+rdma_verbs/results/

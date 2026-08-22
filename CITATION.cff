@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software artifact, please cite it using the metadata below."
+title: "VLLEA Tofino Model Reference Implementation"
+type: software
+version: 1.0.0
+date-released: 2026-08-23
+repository-code: "https://github.com/lkx1027/vllea-tofino-model"
+authors:
+  - family-names: Jiang
+    given-names: Wei
+  - family-names: Li
+    given-names: Hao
+  - family-names: Wu
+    given-names: Jing
+  - family-names: Cheng
+    given-names: Mengyao
+  - family-names: Bie
+    given-names: Weiwei
+  - family-names: Wu
+    given-names: Gang
+abstract: >-
+  A compile-oriented TNA/P4_16 reconstruction and test harness for the
+  programmable-switch link-emulation mechanisms described in Programmable
+  Data Plane-Based Link Emulation for Constellation Networks. This artifact is
+  not the unavailable original prototype source.
+keywords:
+  - P4
+  - Tofino
+  - network emulation
+  - constellation networks
+  - RDMA

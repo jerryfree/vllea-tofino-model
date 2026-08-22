@@ -1,0 +1,702 @@
+{
+  "compatible_runs": [
+    "run-20260802T025038Z",
+    "run-20260802T025923Z",
+    "run-20260802T031123Z",
+    "run-20260802T031551Z",
+    "run-20260802T031753Z"
+  ],
+  "largest_success": 24576,
+  "smallest_failure": 24577,
+  "source_sha256": "8da5ced69f1d717f38f405f89d8974a592ebec31eb342a3c14ecbd197cc75124",
+  "variants": [
+    {
+      "capacity": 100,
+      "compiler_version": "9.13.4",
+      "elapsed_seconds": 9.83,
+      "exit_code": 0,
+      "failure_summary": null,
+      "mau_stages_used": 9,
+      "resources": {
+        "action_bus_bytes": {
+          "percent": 10.8073,
+          "total": 1536,
+          "used": 166
+        },
+        "action_slots": {
+          "percent": 0.0,
+          "total": 1152,
+          "used": 0
+        },
+        "exact_result_buses": {
+          "percent": 6.7708,
+          "total": 192,
+          "used": 13
+        },
+        "exact_search_buses": {
+          "percent": 8.3333,
+          "total": 192,
+          "used": 16
+        },
+        "hash_bits": {
+          "percent": 7.7324,
+          "total": 4992,
+          "used": 386
+        },
+        "input_xbar_bytes": {
+          "percent": 2.3196,
+          "total": 2328,
+          "used": 54
+        },
+        "logical_tables": {
+          "percent": 19.7917,
+          "total": 192,
+          "used": 38
+        },
+        "map_ram": {
+          "percent": 2.2569,
+          "total": 576,
+          "used": 13
+        },
+        "meter_alu": {
+          "percent": 12.5,
+          "total": 48,
+          "used": 6
+        },
+        "phv_containers": {
+          "percent": 24.1071,
+          "total": 224,
+          "used": 54
+        },
+        "sram": {
+          "percent": 7.6042,
+          "total": 960,
+          "used": 73
+        },
+        "statistic_alu": {
+          "percent": 0.0,
+          "total": 48,
+          "used": 0
+        },
+        "tcam": {
+          "percent": 0.0,
+          "total": 288,
+          "used": 0
+        },
+        "vliw_instructions": {
+          "percent": 7.2917,
+          "total": 384,
+          "used": 28
+        }
+      },
+      "run": "run-20260802T031753Z",
+      "status": "success"
+    },
+    {
+      "capacity": 1000,
+      "compiler_version": "9.13.4",
+      "elapsed_seconds": 8.895,
+      "exit_code": 0,
+      "failure_summary": null,
+      "mau_stages_used": 9,
+      "resources": {
+        "action_bus_bytes": {
+          "percent": 10.8073,
+          "total": 1536,
+          "used": 166
+        },
+        "action_slots": {
+          "percent": 0.0,
+          "total": 1152,
+          "used": 0
+        },
+        "exact_result_buses": {
+          "percent": 6.7708,
+          "total": 192,
+          "used": 13
+        },
+        "exact_search_buses": {
+          "percent": 8.3333,
+          "total": 192,
+          "used": 16
+        },
+        "hash_bits": {
+          "percent": 7.7324,
+          "total": 4992,
+          "used": 386
+        },
+        "input_xbar_bytes": {
+          "percent": 2.3196,
+          "total": 2328,
+          "used": 54
+        },
+        "logical_tables": {
+          "percent": 19.7917,
+          "total": 192,
+          "used": 38
+        },
+        "map_ram": {
+          "percent": 2.2569,
+          "total": 576,
+          "used": 13
+        },
+        "meter_alu": {
+          "percent": 12.5,
+          "total": 48,
+          "used": 6
+        },
+        "phv_containers": {
+          "percent": 24.1071,
+          "total": 224,
+          "used": 54
+        },
+        "sram": {
+          "percent": 7.6042,
+          "total": 960,
+          "used": 73
+        },
+        "statistic_alu": {
+          "percent": 0.0,
+          "total": 48,
+          "used": 0
+        },
+        "tcam": {
+          "percent": 0.0,
+          "total": 288,
+          "used": 0
+        },
+        "vliw_instructions": {
+          "percent": 7.2917,
+          "total": 384,
+          "used": 28
+        }
+      },
+      "run": "run-20260802T025923Z",
+      "status": "success"
+    },
+    {
+      "capacity": 10000,
+      "compiler_version": "9.13.4",
+      "elapsed_seconds": 8.541,
+      "exit_code": 0,
+      "failure_summary": null,
+      "mau_stages_used": 9,
+      "resources": {
+        "action_bus_bytes": {
+          "percent": 10.8073,
+          "total": 1536,
+          "used": 166
+        },
+        "action_slots": {
+          "percent": 0.0,
+          "total": 1152,
+          "used": 0
+        },
+        "exact_result_buses": {
+          "percent": 6.7708,
+          "total": 192,
+          "used": 13
+        },
+        "exact_search_buses": {
+          "percent": 8.3333,
+          "total": 192,
+          "used": 16
+        },
+        "hash_bits": {
+          "percent": 7.8526,
+          "total": 4992,
+          "used": 392
+        },
+        "input_xbar_bytes": {
+          "percent": 2.3196,
+          "total": 2328,
+          "used": 54
+        },
+        "logical_tables": {
+          "percent": 19.7917,
+          "total": 192,
+          "used": 38
+        },
+        "map_ram": {
+          "percent": 5.2083,
+          "total": 576,
+          "used": 30
+        },
+        "meter_alu": {
+          "percent": 12.5,
+          "total": 48,
+          "used": 6
+        },
+        "phv_containers": {
+          "percent": 24.1071,
+          "total": 224,
+          "used": 54
+        },
+        "sram": {
+          "percent": 12.8125,
+          "total": 960,
+          "used": 123
+        },
+        "statistic_alu": {
+          "percent": 0.0,
+          "total": 48,
+          "used": 0
+        },
+        "tcam": {
+          "percent": 0.0,
+          "total": 288,
+          "used": 0
+        },
+        "vliw_instructions": {
+          "percent": 7.2917,
+          "total": 384,
+          "used": 28
+        }
+      },
+      "run": "run-20260802T025923Z",
+      "status": "success"
+    },
+    {
+      "capacity": 20000,
+      "compiler_version": "9.13.4",
+      "elapsed_seconds": 12.602,
+      "exit_code": 0,
+      "failure_summary": null,
+      "mau_stages_used": 10,
+      "resources": {
+        "action_bus_bytes": {
+          "percent": 15.1693,
+          "total": 1536,
+          "used": 233
+        },
+        "action_slots": {
+          "percent": 0.0,
+          "total": 1152,
+          "used": 0
+        },
+        "exact_result_buses": {
+          "percent": 7.2917,
+          "total": 192,
+          "used": 14
+        },
+        "exact_search_buses": {
+          "percent": 9.375,
+          "total": 192,
+          "used": 18
+        },
+        "hash_bits": {
+          "percent": 8.8141,
+          "total": 4992,
+          "used": 440
+        },
+        "input_xbar_bytes": {
+          "percent": 2.4485,
+          "total": 2328,
+          "used": 57
+        },
+        "logical_tables": {
+          "percent": 20.3125,
+          "total": 192,
+          "used": 39
+        },
+        "map_ram": {
+          "percent": 8.3333,
+          "total": 576,
+          "used": 48
+        },
+        "meter_alu": {
+          "percent": 12.5,
+          "total": 48,
+          "used": 6
+        },
+        "phv_containers": {
+          "percent": 24.1071,
+          "total": 224,
+          "used": 54
+        },
+        "sram": {
+          "percent": 22.1875,
+          "total": 960,
+          "used": 213
+        },
+        "statistic_alu": {
+          "percent": 0.0,
+          "total": 48,
+          "used": 0
+        },
+        "tcam": {
+          "percent": 0.0,
+          "total": 288,
+          "used": 0
+        },
+        "vliw_instructions": {
+          "percent": 7.5521,
+          "total": 384,
+          "used": 29
+        }
+      },
+      "run": "run-20260802T025923Z",
+      "status": "success"
+    },
+    {
+      "capacity": 22000,
+      "compiler_version": "9.13.4",
+      "elapsed_seconds": 13.73,
+      "exit_code": 0,
+      "failure_summary": null,
+      "mau_stages_used": 10,
+      "resources": {
+        "action_bus_bytes": {
+          "percent": 15.1693,
+          "total": 1536,
+          "used": 233
+        },
+        "action_slots": {
+          "percent": 0.0,
+          "total": 1152,
+          "used": 0
+        },
+        "exact_result_buses": {
+          "percent": 7.2917,
+          "total": 192,
+          "used": 14
+        },
+        "exact_search_buses": {
+          "percent": 9.375,
+          "total": 192,
+          "used": 18
+        },
+        "hash_bits": {
+          "percent": 8.8141,
+          "total": 4992,
+          "used": 440
+        },
+        "input_xbar_bytes": {
+          "percent": 2.4485,
+          "total": 2328,
+          "used": 57
+        },
+        "logical_tables": {
+          "percent": 20.3125,
+          "total": 192,
+          "used": 39
+        },
+        "map_ram": {
+          "percent": 9.375,
+          "total": 576,
+          "used": 54
+        },
+        "meter_alu": {
+          "percent": 12.5,
+          "total": 48,
+          "used": 6
+        },
+        "phv_containers": {
+          "percent": 24.1071,
+          "total": 224,
+          "used": 54
+        },
+        "sram": {
+          "percent": 23.125,
+          "total": 960,
+          "used": 222
+        },
+        "statistic_alu": {
+          "percent": 0.0,
+          "total": 48,
+          "used": 0
+        },
+        "tcam": {
+          "percent": 0.0,
+          "total": 288,
+          "used": 0
+        },
+        "vliw_instructions": {
+          "percent": 7.5521,
+          "total": 384,
+          "used": 29
+        }
+      },
+      "run": "run-20260802T025923Z",
+      "status": "success"
+    },
+    {
+      "capacity": 24000,
+      "compiler_version": "9.13.4",
+      "elapsed_seconds": 13.99,
+      "exit_code": 0,
+      "failure_summary": null,
+      "mau_stages_used": 10,
+      "resources": {
+        "action_bus_bytes": {
+          "percent": 15.1693,
+          "total": 1536,
+          "used": 233
+        },
+        "action_slots": {
+          "percent": 0.0,
+          "total": 1152,
+          "used": 0
+        },
+        "exact_result_buses": {
+          "percent": 7.2917,
+          "total": 192,
+          "used": 14
+        },
+        "exact_search_buses": {
+          "percent": 9.375,
+          "total": 192,
+          "used": 18
+        },
+        "hash_bits": {
+          "percent": 8.8542,
+          "total": 4992,
+          "used": 442
+        },
+        "input_xbar_bytes": {
+          "percent": 2.4485,
+          "total": 2328,
+          "used": 57
+        },
+        "logical_tables": {
+          "percent": 20.3125,
+          "total": 192,
+          "used": 39
+        },
+        "map_ram": {
+          "percent": 9.7222,
+          "total": 576,
+          "used": 56
+        },
+        "meter_alu": {
+          "percent": 12.5,
+          "total": 48,
+          "used": 6
+        },
+        "phv_containers": {
+          "percent": 24.1071,
+          "total": 224,
+          "used": 54
+        },
+        "sram": {
+          "percent": 24.7917,
+          "total": 960,
+          "used": 238
+        },
+        "statistic_alu": {
+          "percent": 0.0,
+          "total": 48,
+          "used": 0
+        },
+        "tcam": {
+          "percent": 0.0,
+          "total": 288,
+          "used": 0
+        },
+        "vliw_instructions": {
+          "percent": 7.5521,
+          "total": 384,
+          "used": 29
+        }
+      },
+      "run": "run-20260802T025923Z",
+      "status": "success"
+    },
+    {
+      "capacity": 24500,
+      "compiler_version": "9.13.4",
+      "elapsed_seconds": 13.175,
+      "exit_code": 0,
+      "failure_summary": null,
+      "mau_stages_used": 10,
+      "resources": {
+        "action_bus_bytes": {
+          "percent": 15.1693,
+          "total": 1536,
+          "used": 233
+        },
+        "action_slots": {
+          "percent": 0.0,
+          "total": 1152,
+          "used": 0
+        },
+        "exact_result_buses": {
+          "percent": 7.2917,
+          "total": 192,
+          "used": 14
+        },
+        "exact_search_buses": {
+          "percent": 9.375,
+          "total": 192,
+          "used": 18
+        },
+        "hash_bits": {
+          "percent": 8.8542,
+          "total": 4992,
+          "used": 442
+        },
+        "input_xbar_bytes": {
+          "percent": 2.4485,
+          "total": 2328,
+          "used": 57
+        },
+        "logical_tables": {
+          "percent": 20.3125,
+          "total": 192,
+          "used": 39
+        },
+        "map_ram": {
+          "percent": 9.7222,
+          "total": 576,
+          "used": 56
+        },
+        "meter_alu": {
+          "percent": 12.5,
+          "total": 48,
+          "used": 6
+        },
+        "phv_containers": {
+          "percent": 24.1071,
+          "total": 224,
+          "used": 54
+        },
+        "sram": {
+          "percent": 24.7917,
+          "total": 960,
+          "used": 238
+        },
+        "statistic_alu": {
+          "percent": 0.0,
+          "total": 48,
+          "used": 0
+        },
+        "tcam": {
+          "percent": 0.0,
+          "total": 288,
+          "used": 0
+        },
+        "vliw_instructions": {
+          "percent": 7.5521,
+          "total": 384,
+          "used": 29
+        }
+      },
+      "run": "run-20260802T025923Z",
+      "status": "success"
+    },
+    {
+      "capacity": 24576,
+      "compiler_version": "9.13.4",
+      "elapsed_seconds": 13.418,
+      "exit_code": 0,
+      "failure_summary": null,
+      "mau_stages_used": 10,
+      "resources": {
+        "action_bus_bytes": {
+          "percent": 15.1693,
+          "total": 1536,
+          "used": 233
+        },
+        "action_slots": {
+          "percent": 0.0,
+          "total": 1152,
+          "used": 0
+        },
+        "exact_result_buses": {
+          "percent": 7.2917,
+          "total": 192,
+          "used": 14
+        },
+        "exact_search_buses": {
+          "percent": 9.375,
+          "total": 192,
+          "used": 18
+        },
+        "hash_bits": {
+          "percent": 8.8542,
+          "total": 4992,
+          "used": 442
+        },
+        "input_xbar_bytes": {
+          "percent": 2.4485,
+          "total": 2328,
+          "used": 57
+        },
+        "logical_tables": {
+          "percent": 20.3125,
+          "total": 192,
+          "used": 39
+        },
+        "map_ram": {
+          "percent": 9.7222,
+          "total": 576,
+          "used": 56
+        },
+        "meter_alu": {
+          "percent": 12.5,
+          "total": 48,
+          "used": 6
+        },
+        "phv_containers": {
+          "percent": 24.1071,
+          "total": 224,
+          "used": 54
+        },
+        "sram": {
+          "percent": 24.7917,
+          "total": 960,
+          "used": 238
+        },
+        "statistic_alu": {
+          "percent": 0.0,
+          "total": 48,
+          "used": 0
+        },
+        "tcam": {
+          "percent": 0.0,
+          "total": 288,
+          "used": 0
+        },
+        "vliw_instructions": {
+          "percent": 7.5521,
+          "total": 384,
+          "used": 29
+        }
+      },
+      "run": "run-20260802T025923Z",
+      "status": "success"
+    },
+    {
+      "capacity": 24577,
+      "elapsed_seconds": 15.553,
+      "exit_code": 2,
+      "failure_summary": "Could not place table tbl_vllea_v1_reference569: table tbl_vllea_v1_reference569 could not fit in stage 2 with 1 entries along with 24577 entries of Meter SwitchIngress.rate_meter",
+      "run": "run-20260802T025923Z",
+      "status": "failed"
+    },
+    {
+      "capacity": 24800,
+      "elapsed_seconds": 14.434,
+      "exit_code": 2,
+      "failure_summary": "Could not place table tbl_vllea_v1_reference569: table tbl_vllea_v1_reference569 could not fit in stage 2 with 1 entries along with 24800 entries of Meter SwitchIngress.rate_meter",
+      "run": "run-20260802T025923Z",
+      "status": "failed"
+    },
+    {
+      "capacity": 30000,
+      "elapsed_seconds": 16.057,
+      "exit_code": 2,
+      "failure_summary": "Could not place table tbl_vllea_v1_reference569: table tbl_vllea_v1_reference569 could not fit in stage 2 with 1 entries along with 30000 entries of Meter SwitchIngress.rate_meter",
+      "run": "run-20260802T031123Z",
+      "status": "failed"
+    },
+    {
+      "capacity": 40000,
+      "elapsed_seconds": 15.258,
+      "exit_code": 2,
+      "failure_summary": "Could not place table tbl_vllea_v1_reference569: table tbl_vllea_v1_reference569 could not fit in stage 2 with 1 entries along with 40000 entries of Meter SwitchIngress.rate_meter",
+      "run": "run-20260802T031123Z",
+      "status": "failed"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+ibverbs-providers:amd64	50.0-2ubuntu0.2
+libibverbs-dev:amd64	50.0-2ubuntu0.2
+libibverbs1:amd64	50.0-2ubuntu0.2
+rdma-core	50.0-2ubuntu0.2
