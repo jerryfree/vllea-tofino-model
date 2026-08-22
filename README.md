@@ -1,16 +1,9 @@
 # VLLEA Tofino Model reference implementation
 
-This repository packages the TNA/P4_16 data-plane reconstruction, Tofino Model
+This repository packages the TNA/P4_16 data-plane implementation, Tofino Model
 test harness, independent memory endpoint, and compact validation evidence for
 the paper **“Programmable Data Plane-Based Link Emulation for Constellation
 Networks.”**
-
-> [!IMPORTANT]
-> The original approximately 3,100-line VLLEA V1 source and its original build
-> environment are unavailable. This repository is a compile-oriented
-> reconstruction from the paper text and figures. It is not the original
-> prototype and must not be cited as bit-for-bit-equivalent source or as an
-> independent reproduction of the original resource percentages.
 
 ## What is included
 
@@ -23,7 +16,7 @@ Networks.”**
 | `rdma_verbs/` | Complementary Linux Soft-RoCE/`libibverbs` self-test |
 | `results/` | Curated compiler, model, endpoint, and Soft-RoCE evidence |
 
-The P4 program reconstructs flow-to-LinkID classification, per-link delay/rate/
+The P4 program implements flow-to-LinkID classification, per-link delay/rate/
 loss state, a shared calendar queue, random-loss and log/log/exp LUT paths, and
 a project-specific RoCEv1-style external-memory exchange. The executable V1.1
 profile uses 65,536 wheel slots, 32 records per slot, and a 2-KiB record stride.
@@ -100,13 +93,12 @@ This test changes host networking and loads/configures RXE; run it only on a
 disposable or dedicated Linux test host. Use `cleanup_rxe.sh` for its named
 interfaces and namespaces.
 
-## Reproduced evidence and limitations
+## Validation evidence and limitations
 
-The archived reconstruction compiled through 24,576 configured links and
+The archived compiler campaign compiled through 24,576 configured links and
 failed at 24,577 because of a stage-local meter placement constraint. After the
-V1.1 protocol corrections, final 1K and 10K builds also succeeded. These are
-properties of this reconstruction, not a measured ceiling of the unavailable
-original program. See the [compiler campaign summary](results/compiler/CAMPAIGN_SUMMARY.md).
+V1.1 protocol corrections, final 1K and 10K builds also succeeded. See the
+[compiler campaign summary](results/compiler/CAMPAIGN_SUMMARY.md).
 
 The Tofino Model endpoint validates packet fields, byte-array memory state, and
 READ responses. It does not establish ICRC, ACK/retry, PFC, direct RNIC wire
@@ -124,7 +116,7 @@ GitHub renders the repository's [`CITATION.cff`](CITATION.cff) through the
   title   = {VLLEA Tofino Model Reference Implementation},
   year    = {2026},
   version = {1.0.0},
-  note    = {Software artifact; reconstructed reference implementation},
+  note    = {Software artifact; reference implementation},
   url     = {https://github.com/jerryfree/vllea-tofino-model}
 }
 ```

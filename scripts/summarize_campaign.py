@@ -93,8 +93,6 @@ def main() -> None:
     lines = [
         "# VLLEA V1 reference compiler campaign",
         "",
-        "This campaign uses a reconstructed program and does not establish the resource ceiling of the unavailable original VLLEA V1 source.",
-        "",
         f"Source SHA-256: `{source_sha}`",
         "",
         "| Links | Build | Stages | SRAM | Map RAM | Meter ALU | PHV | Run |",

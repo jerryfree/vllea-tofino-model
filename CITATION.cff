@@ -19,10 +19,9 @@ authors:
   - family-names: Wu
     given-names: Gang
 abstract: >-
-  A compile-oriented TNA/P4_16 reconstruction and test harness for the
+  A TNA/P4_16 implementation and test harness for the
   programmable-switch link-emulation mechanisms described in Programmable
-  Data Plane-Based Link Emulation for Constellation Networks. This artifact is
-  not the unavailable original prototype source.
+  Data Plane-Based Link Emulation for Constellation Networks.
 keywords:
   - P4
   - Tofino

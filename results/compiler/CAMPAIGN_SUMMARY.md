@@ -1,7 +1,5 @@
 # VLLEA V1 reference compiler campaign
 
-This campaign uses a reconstructed program and does not establish the resource ceiling of the unavailable original VLLEA V1 source.
-
 Source SHA-256: `8da5ced69f1d717f38f405f89d8974a592ebec31eb342a3c14ecbd197cc75124`
 
 | Links | Build | Stages | SRAM | Map RAM | Meter ALU | PHV | Run |

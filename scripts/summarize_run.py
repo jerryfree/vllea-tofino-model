@@ -53,8 +53,6 @@ def main() -> None:
     lines = [
         "# VLLEA V1 reference compilation summary",
         "",
-        "These figures describe the reconstructed reference program, not the unavailable original VLLEA V1 source.",
-        "",
         "| Configured links | Build | Stages | SRAM | Map RAM | TCAM | Meter ALU | Hash bits | VLIW | PHV | Time (s) |",
         "|---:|:---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
     ]

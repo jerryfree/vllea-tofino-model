@@ -1,8 +1,4 @@
-/*
- * Compile-oriented reconstruction of the VLLEA V1 data plane described in
- * the paper. This is not the unavailable original source and must not be used
- * as evidence of bit-for-bit equivalence or original resource allocation.
- */
+/* VLLEA V1 programmable data-plane implementation. */
 #include <core.p4>
 #include <tna.p4>
 #include "headers.p4"

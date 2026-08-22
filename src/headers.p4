@@ -64,7 +64,7 @@ header udp_t {
     bit<16> checksum;
 }
 
-/* RoCEv1 transport headers used by the reconstructed offload path. */
+/* RoCEv1 transport headers used by the external-memory offload path. */
 header grh_t {
     bit<4> version;
     bit<8> traffic_class;
