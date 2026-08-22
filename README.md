@@ -125,7 +125,7 @@ GitHub renders the repository's [`CITATION.cff`](CITATION.cff) through the
   year    = {2026},
   version = {1.0.0},
   note    = {Software artifact; reconstructed reference implementation},
-  url     = {https://github.com/lkx1027/vllea-tofino-model}
+  url     = {https://github.com/jerryfree/vllea-tofino-model}
 }
 ```
 

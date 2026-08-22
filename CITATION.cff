@@ -4,7 +4,7 @@ title: "VLLEA Tofino Model Reference Implementation"
 type: software
 version: 1.0.0
 date-released: 2026-08-23
-repository-code: "https://github.com/lkx1027/vllea-tofino-model"
+repository-code: "https://github.com/jerryfree/vllea-tofino-model"
 authors:
   - family-names: Jiang
     given-names: Wei
